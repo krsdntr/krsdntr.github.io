@@ -3,20 +3,20 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Krisdiantoro — Biochemistry, Bioinformatics &amp; Scientific Software</title>
-  <meta name="description" content="Academic portfolio of Krisdiantoro — M.Sc. Candidate in Biochemistry at IPB University and Research Assistant at BRIN. Protein biochemistry, structural bioinformatics, and reproducible scientific tools." />
-  <meta name="theme-color" content="#0f766e" />
+  <title>Krisdiantoro — Biochemistry &amp; Bioinformatics</title>
+  <meta name="description" content="Krisdiantoro — M.Sc. candidate in Biochemistry at IPB University and Research Assistant at BRIN. Protein biochemistry, structural bioinformatics, and deterministic scientific software." />
+  <meta name="theme-color" content="#0B5D6B" />
 
-  <!-- Open Graph -->
-  <meta property="og:title" content="Krisdiantoro — Biochemistry &amp; Bioinformatics Portfolio" />
-  <meta property="og:description" content="Marine protein biochemistry, computational biology, SHA-256 reproducibility audits, and open scientific tools (ChemFlow, Biopygeon, PadiManager)." />
+  <meta property="og:title" content="Krisdiantoro — Biochemistry &amp; Bioinformatics" />
+  <meta property="og:description" content="Protein biochemistry, structural bioinformatics, reproducibility audits, and open scientific tools: ChemFlow, Biopygeon, and PadiManager." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://krsdntr.github.io/" />
+  <meta property="og:image" content="https://krsdntr.github.io/assets/portrait.jpg" />
 
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
   <script>
     (function () {
@@ -32,19 +32,16 @@
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a href="#top" class="brand" aria-label="Krisdiantoro Home">
-        <span class="brand-dot" aria-hidden="true">K</span>
-        <span>Krisdiantoro</span>
-      </a>
+      <a href="#top" class="brand">Krisdiantoro</a>
 
       <div class="nav-group">
         <nav class="nav-links" aria-label="Primary navigation">
-          <a href="#research" class="nav-link">Research</a>
           <a href="#software" class="nav-link">Software</a>
+          <a href="#research" class="nav-link">Research</a>
           <a href="#background" class="nav-link hide-xs">Background</a>
           <a href="#contact" class="nav-link">Contact</a>
         </nav>
-        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle light/dark theme">
+        <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme" title="Toggle light or dark theme">
           <svg id="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
           </svg>
@@ -57,274 +54,255 @@
   </header>
 
   <main id="top">
-    <!-- Hero -->
+    <!-- Asymmetric Portrait Hero -->
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <span class="eyebrow">IPB University &amp; BRIN • Bogor, Indonesia</span>
-          <h1>Bridging wet-lab <em>protein biochemistry</em> with reproducible computational tools.</h1>
+          <h1 class="hero-name">Krisdiantoro</h1>
+          <p class="hero-lead">Biochemistry researcher and scientific software builder at IPB University and BRIN.</p>
           <p class="hero-bio">
-            I am <strong>Krisdiantoro</strong>, an M.Sc. candidate in Biochemistry at IPB University and Degree by Research Assistant at the Research Center for Biomass and Bioproducts, National Research and Innovation Agency (BRIN). I study marine sea cucumber lectins and build deterministic, lightweight software for laboratory and bioinformatics workflows.
+            I am pursuing an M.Sc. in Biochemistry through the Degree by Research program at Indonesia's National Research and Innovation Agency (BRIN). My work connects wet-lab sea cucumber lectin purification with structural bioinformatics, SHA-256 database audits, and lightweight tools researchers can use without friction.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="mailto:yohaneskrisdiantoro1@gmail.com?subject=CV%20Request%20-%20Krisdiantoro&amp;body=Hi%20Krisdiantoro%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20latest%20CV.%0A%0ABest%20regards%2C">
               Request CV
             </a>
-            <a class="btn" href="https://www.linkedin.com/in/krisdiantoro" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-            <a class="btn" href="https://github.com/krsdntr" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <a class="text-link" href="https://www.linkedin.com/in/krisdiantoro" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="text-link" href="https://github.com/krsdntr" target="_blank" rel="noreferrer">GitHub</a>
           </div>
+          <p class="hero-meta">Bogor, West Java, Indonesia (UTC+7)</p>
         </div>
 
-        <aside class="profile-card" aria-label="Profile overview">
-          <h2 class="profile-card-label">At a Glance</h2>
-          <dl class="fact-list">
-            <div class="fact">
-              <dt>Affiliation</dt>
-              <dd>Research Center for Biomass and Bioproducts, BRIN</dd>
-            </div>
-            <div class="fact">
-              <dt>Education</dt>
-              <dd>M.Sc. Biochemistry (IPB University, GPA 3.78/4.00)</dd>
-            </div>
-            <div class="fact">
-              <dt>Focus Areas</dt>
-              <dd>Protein FPLC • Structural Bioinformatics • Reproducible Audits</dd>
-            </div>
-            <div class="fact">
-              <dt>Location</dt>
-              <dd>Bogor, West Java, Indonesia (UTC+7)</dd>
-            </div>
-          </dl>
-          <div class="status-pill">
-            <span class="pulse" aria-hidden="true"></span>
-            Open to R&amp;D &amp; Bioinformatics collaborations
+        <figure class="portrait-figure">
+          <div class="portrait-frame">
+            <picture>
+              <source srcset="assets/portrait.webp" type="image/webp" />
+              <img src="assets/portrait.jpg" alt="Portrait of Krisdiantoro" width="720" height="900" decoding="async" fetchpriority="high" />
+            </picture>
           </div>
-        </aside>
+          <figcaption class="portrait-caption">
+            M.Sc. Biochemistry, IPB University &mdash; Research Assistant, Research Center for Biomass and Bioproducts, BRIN.
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- Research Focus & Manuscripts -->
-    <section id="research" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-num">01 / Research</span>
-            <h2>Research Focus &amp; Manuscripts</h2>
-          </div>
-          <p class="section-desc">Marine bioresources, lectin–glycan recognition, and verifiable computational workflows.</p>
-        </div>
-
-        <div class="grid-3">
-          <article class="card">
-            <span class="card-tag">Wet-Lab Biochemistry</span>
-            <h3><em>Bohadschia marmorata</em> Lectin Fractionation</h3>
-            <p>
-              Isolation and biochemical characterization of sea cucumber body-wall proteins via Tris-HCl extraction, dialysis, strong anion-exchange FPLC (ÄKTA Pure, HiTrap Q HP 5 mL), Amicon 10 kDa ultrafiltration, Bradford assay, hemagglutination, and reducing SDS-PAGE with densitometry.
-            </p>
-            <div class="card-meta">M.Sc. Thesis • IPB University &amp; BRIN</div>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">Computational Biology</span>
-            <h3><em>Holothuria leucospilota</em> C-Type Lectin Discovery</h3>
-            <p>
-              Integrated in silico discovery pipeline combining SignalP 6.0 gating, MAFFT/IQ-TREE 2 phylogenomics, AlphaFold 3 structural modeling, AutoDock Vina cancer-glycan docking, and PAML CodeML positive-selection analysis.
-            </p>
-            <div class="card-meta">Manuscript Completed • Target: CBAC (Elsevier)</div>
-          </article>
-
-          <article class="card">
-            <span class="card-tag">Reproducibility &amp; Synthesis</span>
-            <h3>Lectinome Audits &amp; Scoping Review</h3>
-            <p>
-              Deterministic SHA-256 cross-snapshot reproducibility audit of UniLectin3D alongside a systematic scoping review and bibliometric synthesis of Holothuriidae lectins in breast cancer discovery.
-            </p>
-            <div class="card-meta">Submitted: Natural Product Research • Ready: UniLectin3D Audit</div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Selected Software & Tools -->
+    <!-- Software Showcase (Asymmetric: 1 Featured Split + 2-Column Pair) -->
     <section id="software" class="section">
       <div class="wrap">
-        <div class="section-head">
-          <div>
-            <span class="section-num">02 / Software</span>
-            <h2>Selected Open Tools</h2>
+        <h2 class="section-heading">Selected software</h2>
+        <p class="section-intro">Deterministic tools built for real laboratory, literature review, and field workflows. Each runs locally or in the browser with automated test coverage.</p>
+
+        <article class="feature-split">
+          <div class="feature-body">
+            <div class="proj-head">
+              <h3 class="proj-title">ChemFlow</h3>
+              <span class="proj-ver">v1.2</span>
+            </div>
+            <p class="proj-role">Wet-lab protein biochemistry and FPLC buffer planner</p>
+            <p class="proj-desc">
+              Runs entirely in the browser with zero server dependency. Parses FASTA or fetches UniProt sequences to compute pI, MW, GRAVY, and titration curves, then outputs counter-ion-safe IEX buffer recipes supporting 7 buffer systems, hydrate salts, liquid glacial acetic acid, DTT/EDTA stock pipetting, paired FPLC Buffer A/B sheets, shareable links, and A4 PDF protocols.
+            </p>
+            <p class="proj-tech">React 19, TypeScript, Vite, Vitest (12/12 passing)</p>
+            <div class="proj-actions">
+              <a class="btn btn-primary btn-sm" href="https://krsdntr.github.io/chemflow/" target="_blank" rel="noreferrer">Open live app</a>
+              <a class="text-link" href="https://github.com/krsdntr/chemflow" target="_blank" rel="noreferrer">Source on GitHub</a>
+            </div>
           </div>
-          <p class="section-desc">Practical, deterministic web apps and research software — built with automated tests and zero server bloat.</p>
-        </div>
 
-        <div class="grid-3">
-          <article class="card software-card">
-            <div class="software-top">
-              <div>
-                <span class="card-tag">Wet-Lab Flagship</span>
-                <h3>ChemFlow</h3>
-              </div>
-              <span class="version-badge">v1.2</span>
+          <aside class="spec-sheet" aria-label="Example ChemFlow FPLC recipe output">
+            <div class="spec-title">
+              <span>Example output: BSA (P02769)</span>
+              <span>AEX safe</span>
             </div>
-            <p>
-              100% client-side protein characterization and counter-ion-safe FPLC buffer formulation. Supports 7 buffer systems, hydrate salts, liquid glacial acetic acid, stock pipetting (DTT/EDTA), Buffer A+B pairs, shareable links, and A4 PDF protocols.
+            <dl class="spec-rows">
+              <div class="spec-row"><dt>Isoelectric point</dt><dd>pI 5.74 (acidic)</dd></div>
+              <div class="spec-row"><dt>Recommended system</dt><dd>Bis-Tris 20 mM</dd></div>
+              <div class="spec-row"><dt>Target pH and temp</dt><dd>6.74 at 4 °C</dd></div>
+              <div class="spec-row"><dt>Additive (stock)</dt><dd>1 mM DTT (500 µL)</dd></div>
+              <div class="spec-row"><dt>Buffer A / Buffer B</dt><dd>0 / 1000 mM NaCl</dd></div>
+            </dl>
+            <div class="spec-foot">Computed client-side via EMBOSS pKa bisection and temperature-corrected Henderson-Hasselbalch.</div>
+          </aside>
+        </article>
+
+        <div class="software-pair">
+          <article class="pair-item">
+            <div class="proj-head">
+              <h3 class="proj-title">Biopygeon</h3>
+              <span class="proj-ver">v2.1</span>
+            </div>
+            <p class="proj-role">Dry-lab literature, PRISMA, and protein target workbench</p>
+            <p class="proj-desc">
+              Lightweight Python CLI and native Chrome/Edge desktop dashboard with no required API keys. Searches OpenAlex, PubMed (with full XML abstracts), and Europe PMC up to 500 records per source, performs SHA-256 audited deduplication and PRISMA screening, exports offline SVG bibliometric reports, and computes AutoDock Vina ligand grid boxes before cleaning PDB files.
             </p>
-            <div class="tag-row">
-              <span class="tag">React 19</span>
-              <span class="tag">TypeScript</span>
-              <span class="tag">Vitest (12/12)</span>
-            </div>
-            <div class="software-actions">
-              <a class="btn btn-primary btn-sm" href="https://krsdntr.github.io/chemflow/" target="_blank" rel="noreferrer">Open Live App ↗</a>
-              <a class="btn btn-sm" href="https://github.com/krsdntr/chemflow" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <p class="proj-tech">Python, Typer, Pandas, Pytest (14/14 passing)</p>
+            <div class="proj-actions">
+              <a class="btn btn-sm" href="https://github.com/krsdntr/biopygeon" target="_blank" rel="noreferrer">View on GitHub</a>
             </div>
           </article>
 
-          <article class="card software-card">
-            <div class="software-top">
-              <div>
-                <span class="card-tag">Dry-Lab Flagship</span>
-                <h3>Biopygeon</h3>
-              </div>
-              <span class="version-badge">v2.1</span>
+          <article class="pair-item">
+            <div class="proj-head">
+              <h3 class="proj-title">PadiManager</h3>
+              <span class="proj-ver">v1.2.1</span>
             </div>
-            <p>
-              Reproducible literature, PRISMA screening, bibliometrics, and protein target workbench. Queries OpenAlex, PubMed (full XML abstracts), and Europe PMC with zero API keys, SHA-256 manifests, AlphaFold/RCSB lookup, Vina ligand grid boxes, and a native HTML desktop launcher.
+            <p class="proj-role">Offline-first Progressive Web App for rice farming</p>
+            <p class="proj-desc">
+              Built for field reliability in Indonesian rice farming. Helps farmers manage multi-plot planting schedules, local area conversions, expenses and harvests, weather caches, live grain price feeds, and symptom guides — installable directly on mobile and desktop with Workbox precaching and IndexedDB storage.
             </p>
-            <div class="tag-row">
-              <span class="tag">Python</span>
-              <span class="tag">SHA-256</span>
-              <span class="tag">Pytest (14/14)</span>
-            </div>
-            <div class="software-actions">
-              <a class="btn btn-primary btn-sm" href="https://github.com/krsdntr/biopygeon" target="_blank" rel="noreferrer">View on GitHub ↗</a>
-            </div>
-          </article>
-
-          <article class="card software-card">
-            <div class="software-top">
-              <div>
-                <span class="card-tag">Applied AgriTech PWA</span>
-                <h3>PadiManager</h3>
-              </div>
-              <span class="version-badge">v1.2.1</span>
-            </div>
-            <p>
-              Offline-first Progressive Web App helping Indonesian rice farmers manage multi-plot planting cycles, finances, weather forecasts, live grain prices, and field symptom guides — installable directly on mobile and desktop.
-            </p>
-            <div class="tag-row">
-              <span class="tag">Offline PWA</span>
-              <span class="tag">IndexedDB</span>
-              <span class="tag">React</span>
-            </div>
-            <div class="software-actions">
-              <a class="btn btn-primary btn-sm" href="https://padimanager.pages.dev/" target="_blank" rel="noreferrer">Open Live App ↗</a>
-              <a class="btn btn-sm" href="https://github.com/krsdntr/padimanager" target="_blank" rel="noreferrer">GitHub ↗</a>
+            <p class="proj-tech">React, IndexedDB, Workbox PWA</p>
+            <div class="proj-actions">
+              <a class="btn btn-sm" href="https://padimanager.pages.dev/" target="_blank" rel="noreferrer">Open live app</a>
+              <a class="text-link" href="https://github.com/krsdntr/padimanager" target="_blank" rel="noreferrer">Source on GitHub</a>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Education, Conferences & Leadership -->
+    <!-- Research — Ruled Academic Index -->
+    <section id="research" class="section">
+      <div class="wrap">
+        <h2 class="section-heading">Research and manuscripts</h2>
+        <p class="section-intro">Focus on Indonesian marine bioresources, lectin-glycan recognition, and verifiable computational analysis.</p>
+
+        <div class="index-list">
+          <article class="index-row">
+            <div class="index-label">
+              <h3>Wet-lab biochemistry</h3>
+              <span class="index-status">M.Sc. thesis, IPB &amp; BRIN</span>
+            </div>
+            <div class="index-content">
+              <h4><em>Bohadschia marmorata</em> body-wall protein fractionation</h4>
+              <p>
+                Tris-HCl buffer extraction, dialysis, strong anion-exchange FPLC (ÄKTA Pure, HiTrap Q HP 5 mL, UNICORN), Amicon 10 kDa ultrafiltration, Bradford protein quantification, hemagglutination activity assays, and reducing SDS-PAGE with lane densitometry profiling.
+              </p>
+            </div>
+          </article>
+
+          <article class="index-row">
+            <div class="index-label">
+              <h3>Computational biology</h3>
+              <span class="index-status">Manuscript ready (target: CBAC)</span>
+            </div>
+            <div class="index-content">
+              <h4><em>Holothuria leucospilota</em> C-type lectin discovery</h4>
+              <p>
+                Integrative discovery pipeline combining SignalP 6.0 filtering, MAFFT and IQ-TREE 2 phylogenomics, AlphaFold 3 structural modeling, AutoDock Vina cancer-glycan docking, and PAML CodeML selection analysis.
+              </p>
+            </div>
+          </article>
+
+          <article class="index-row">
+            <div class="index-label">
+              <h3>Reproducibility and review</h3>
+              <span class="index-status">Submitted: Natural Product Research</span>
+            </div>
+            <div class="index-content">
+              <h4>UniLectin3D snapshot audit and Holothuriidae scoping synthesis</h4>
+              <p>
+                Deterministic SHA-256 cross-snapshot reproducibility audit of the UniLectin3D lectinome database alongside a systematic scoping review and bibliometric synthesis of sea cucumber lectins in breast cancer research.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Background — Two-Column Academic Ledger -->
     <section id="background" class="section">
       <div class="wrap">
-        <div class="section-head">
+        <h2 class="section-heading">Education, seminars, and leadership</h2>
+        <p class="section-intro">Academic training at IPB University alongside international scientific presentations and alumni service.</p>
+
+        <div class="ledger-grid">
           <div>
-            <span class="section-num">03 / Background</span>
-            <h2>Education, Seminars &amp; Leadership</h2>
-          </div>
-          <p class="section-desc">Academic foundation, international scientific presentations, and community roles.</p>
-        </div>
+            <h3 class="ledger-col-title">Education</h3>
+            <article class="edu-block">
+              <div class="edu-top">
+                <h3>M.Sc. in Biochemistry</h3>
+                <span class="edu-year">2024 – 2026</span>
+              </div>
+              <p class="edu-meta">IPB University Graduate School (Degree by Research, BRIN)</p>
+              <p class="edu-gpa">GPA 3.78 / 4.00</p>
+              <p class="edu-thesis">Hemagglutination activity and chromatographic fractionation of body-wall proteins from sea cucumber (<em>Bohadschia marmorata</em>), combined with <em>in silico</em> cancer glycan recognition analysis.</p>
+            </article>
 
-        <div class="grid-2">
-          <article class="edu-item">
-            <div class="edu-head">
-              <h3>IPB University — M.Sc. in Biochemistry</h3>
-              <span class="edu-date">2024 – 2026 (Exp.)</span>
-            </div>
-            <div class="edu-sub">Graduate School (Degree by Research, BRIN) • Bogor</div>
-            <span class="edu-gpa">GPA 3.78 / 4.00</span>
-            <p class="edu-thesis">
-              <strong>Thesis:</strong> Hemagglutination activity and chromatographic fractionation of body-wall proteins from sea cucumber (<em>Bohadschia marmorata</em>), combined with <em>in silico</em> cancer glycan recognition analysis.
-            </p>
-          </article>
+            <article class="edu-block">
+              <div class="edu-top">
+                <h3>S.Pi. in Aquatic Product Technology</h3>
+                <span class="edu-year">2019 – 2023</span>
+              </div>
+              <p class="edu-meta">Faculty of Fisheries and Marine Sciences, IPB University</p>
+              <p class="edu-gpa">GPA 3.77 / 4.00 (Cum Laude)</p>
+              <p class="edu-thesis">Antioxidant activity and metabolite profiling of the brown marine algae (<em>Sargassum</em> sp.) from different locations.</p>
+            </article>
+          </div>
 
-          <article class="edu-item">
-            <div class="edu-head">
-              <h3>IPB University — S.Pi. in Aquatic Product Technology</h3>
-              <span class="edu-date">2019 – 2023</span>
-            </div>
-            <div class="edu-sub">Faculty of Fisheries and Marine Sciences • Bogor</div>
-            <span class="edu-gpa">GPA 3.77 / 4.00 (Cum Laude)</span>
-            <p class="edu-thesis">
-              <strong>Thesis:</strong> Antioxidant activity and metabolite profiling of the brown marine algae (<em>Sargassum</em> sp.) from different locations.
-            </p>
-          </article>
-        </div>
-
-        <div class="timeline" aria-label="Conferences, certifications, and leadership">
-          <div class="tl-row">
-            <span class="tl-year">2026–2027</span>
-            <div class="tl-body">
-              <strong>Board Member — HAC IPB</strong>
-              <span>Himpunan Alumni Fakultas Perikanan dan Ilmu Kelautan IPB University (HA-C FPIK IPB).</span>
-            </div>
-          </div>
-          <div class="tl-row">
-            <span class="tl-year">2025</span>
-            <div class="tl-body">
-              <strong>Presenter — ISMM 2025</strong>
-              <span>The 6th International Seminar on Metallurgy and Materials in conjunction with BRIN–ISIS International Neutron and Muon Workshop, presenting sea cucumber lectin characterization findings.</span>
-            </div>
-          </div>
-          <div class="tl-row">
-            <span class="tl-year">2023</span>
-            <div class="tl-body">
-              <strong>Presenter — WCMB 2023</strong>
-              <span>World Conference on Marine Biodiversity, presenting antioxidant activity and metabolite profiling of <em>Sargassum</em> sp. across geographical locations.</span>
-            </div>
-          </div>
-          <div class="tl-row">
-            <span class="tl-year">2022</span>
-            <div class="tl-body">
-              <strong>HACCP Certified</strong>
-              <span>Hazard analysis, Critical Control Point (CCP) monitoring, and seafood/bioproduct safety documentation.</span>
-            </div>
-          </div>
-          <div class="tl-row">
-            <span class="tl-year">2021</span>
-            <div class="tl-body">
-              <strong>National Funding Recipient — PKM-K</strong>
-              <span>Student Creativity Program in Entrepreneurship (Kemendikbud-Dikti), leading aquatic bio-product development.</span>
+          <div>
+            <h3 class="ledger-col-title">Conferences, credentials, and roles</h3>
+            <div class="record-list">
+              <div class="record-row">
+                <span class="record-year">2026–2027</span>
+                <div class="record-body">
+                  <strong>Board Member, HAC IPB</strong>
+                  <span>Himpunan Alumni Fakultas Perikanan dan Ilmu Kelautan IPB University (HA-C FPIK IPB).</span>
+                </div>
+              </div>
+              <div class="record-row">
+                <span class="record-year">2025</span>
+                <div class="record-body">
+                  <strong>Presenter, ISMM 2025</strong>
+                  <span>The 6th International Seminar on Metallurgy and Materials in conjunction with BRIN-ISIS International Neutron and Muon Workshop.</span>
+                </div>
+              </div>
+              <div class="record-row">
+                <span class="record-year">2023</span>
+                <div class="record-body">
+                  <strong>Presenter, WCMB 2023</strong>
+                  <span>World Conference on Marine Biodiversity — antioxidant activity and metabolite profiling of <em>Sargassum</em> sp.</span>
+                </div>
+              </div>
+              <div class="record-row">
+                <span class="record-year">2022</span>
+                <div class="record-body">
+                  <strong>HACCP Certified</strong>
+                  <span>Hazard analysis, Critical Control Point (CCP) monitoring, and bioproduct safety documentation.</span>
+                </div>
+              </div>
+              <div class="record-row">
+                <span class="record-year">2021</span>
+                <div class="record-body">
+                  <strong>Funded Recipient, PKM-K</strong>
+                  <span>National Student Creativity Program in Entrepreneurship (Kemendikbud-Dikti).</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact & CV Request -->
-    <section id="contact" class="contact-section">
-      <div class="wrap">
-        <div class="contact-card">
-          <div>
-            <span class="section-num" style="color:#5eead4">04 / Contact</span>
-            <h2>Get in touch or request my full CV.</h2>
-            <p>
-              To keep personal details private, my full PDF CV is available upon request. Reach out for bioinformatics, biochemistry R&amp;D, research collaborations, or Ph.D. inquiries.
-            </p>
-          </div>
-          <div class="contact-actions">
+    <!-- Quiet Tinted Contact Band -->
+    <section id="contact" class="contact-band">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <h2>Full CV available on request</h2>
+          <p>Reach out for bioinformatics, biochemistry R&amp;D, research collaborations, or Ph.D. inquiries. My PDF CV is shared directly by email to keep personal contact details private.</p>
+        </div>
+
+        <div class="contact-actions">
+          <div class="contact-btns">
             <a class="btn btn-primary" href="mailto:yohaneskrisdiantoro1@gmail.com?subject=CV%20Request%20-%20Krisdiantoro&amp;body=Hi%20Krisdiantoro%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20latest%20CV.%0A%0ABest%20regards%2C">
-              Request CV via Email
+              Request CV via email
             </a>
-            <button id="copy-email-btn" class="btn btn-dark-secondary" type="button">
-              Copy Email Address
-            </button>
-            <div class="contact-row">
-              <a class="btn btn-dark-secondary btn-sm" href="https://www.linkedin.com/in/krisdiantoro" target="_blank" rel="noreferrer">LinkedIn ↗</a>
-              <a class="btn btn-dark-secondary btn-sm" href="https://github.com/krsdntr" target="_blank" rel="noreferrer">GitHub ↗</a>
-            </div>
-            <div id="copy-toast" class="copy-toast" role="status" aria-live="polite"></div>
+            <button id="copy-email-btn" class="btn" type="button">Copy email</button>
+          </div>
+          <div class="contact-btns">
+            <a class="text-link" href="https://www.linkedin.com/in/krisdiantoro" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="text-link" href="https://github.com/krsdntr" target="_blank" rel="noreferrer">GitHub</a>
+            <span id="copy-toast" class="copy-toast" role="status" aria-live="polite"></span>
           </div>
         </div>
       </div>
@@ -333,7 +311,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <span>&copy; 2026 Krisdiantoro &bull; Bogor, Indonesia</span>
+      <span>&copy; 2026 Krisdiantoro</span>
       <div class="footer-links">
         <a href="https://krsdntr.github.io/chemflow/" target="_blank" rel="noreferrer">ChemFlow</a>
         <a href="https://github.com/krsdntr/biopygeon" target="_blank" rel="noreferrer">Biopygeon</a>
@@ -370,7 +348,7 @@
       copyBtn.addEventListener('click', function () {
         if (navigator.clipboard && navigator.clipboard.writeText) {
           navigator.clipboard.writeText(email).then(function () {
-            toast.textContent = 'Copied: ' + email;
+            toast.textContent = 'Copied ' + email;
             setTimeout(function () { toast.textContent = ''; }, 2400);
           }).catch(function () {
             toast.textContent = email;
